@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PhD Application Form - University of Manchester"
+    />
+    <title>PhD Application Form | University of Manchester</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>PhD Application Form</h1>
+      <p class="note">
+        All fields marked * are required. Only PDF files are accepted for
+        uploads.
+      </p>
+
+      <form id="phdForm" enctype="multipart/form-data" novalidate>
+        <!-- Personal Details -->
+        <fieldset>
+          <legend>Personal Details</legend>
+          <label
+            >Full Name*:
+            <input
+              type="text"
+              name="fullName"
+              placeholder="John Doe"
+              required
+            />
+          </label>
+          <label
+            >Email*:
+            <input
+              type="email"
+              name="email"
+              placeholder="john.doe@email.com"
+              required
+            />
+          </label>
+          <label
+            >Phone Number*:
+            <input
+              type="tel"
+              name="phone"
+              placeholder="+44 7700 900123"
+              required
+            />
+          </label>
+          <label
+            >Nationality*:
+            <input
+              type="text"
+              name="nationality"
+              placeholder="Nigerian"
+              required
+            />
+          </label>
+        </fieldset>
+
+        <!-- Academic Details -->
+        <fieldset>
+          <legend>Academic Background</legend>
+          <label
+            >Highest Degree*:
+            <input type="text" name="degree" placeholder="MSc GIS" required />
+          </label>
+          <label
+            >University*:
+            <input
+              type="text"
+              name="university"
+              placeholder="Sheffield Hallam University"
+              required
+            />
+          </label>
+          <label
+            >Graduation Year*:
+            <input
+              type="number"
+              name="gradYear"
+              placeholder="2023"
+              min="1900"
+              max="2099"
+              required
+            />
+          </label>
+        </fieldset>
+
+        <!-- Research Proposal -->
+        <fieldset>
+          <legend>Research Proposal</legend>
+          <label
+            >Title*:
+            <input
+              type="text"
+              name="proposalTitle"
+              placeholder="AI for Urban Sustainability"
+              required
+            />
+          </label>
+          <label
+            >Summary*:
+            <textarea
+              name="proposalSummary"
+              placeholder="Brief summary of your research proposal"
+              rows="4"
+              required
+            ></textarea>
+          </label>
+          <label
+            >Upload Research Proposal (PDF)*:
+            <input type="file" name="proposalFile" accept=".pdf" required />
+          </label>
+        </fieldset>
+
+        <!-- CV Upload -->
+        <fieldset>
+          <legend>Documents</legend>
+          <label
+            >Upload CV (PDF)*:
+            <input type="file" name="cvFile" accept=".pdf" required />
+          </label>
+        </fieldset>
+
+        <!-- Referees -->
+        <fieldset>
+          <legend>Referees</legend>
+          <label
+            >Referee 1 Name*:
+            <input
+              type="text"
+              name="referee1Name"
+              placeholder="Prof. John Smith"
+              required
+            />
+          </label>
+          <label
+            >Referee 1 Email*:
+            <input
+              type="email"
+              name="referee1Email"
+              placeholder="john.smith@uni.edu"
+              required
+            />
+          </label>
+
+          <label
+            >Referee 2 Name*:
+            <input
+              type="text"
+              name="referee2Name"
+              placeholder="Dr. Jane Doe"
+              required
+            />
+          </label>
+          <label
+            >Referee 2 Email*:
+            <input
+              type="email"
+              name="referee2Email"
+              placeholder="jane.doe@uni.edu"
+              required
+            />
+          </label>
+
+          <label
+            >Referee 3 Name*:
+            <input
+              type="text"
+              name="referee3Name"
+              placeholder="Prof. Mark Taylor"
+              required
+            />
+          </label>
+          <label
+            >Referee 3 Email*:
+            <input
+              type="email"
+              name="referee3Email"
+              placeholder="mark.taylor@uni.edu"
+              required
+            />
+          </label>
+        </fieldset>
+
+        <!-- Consent -->
+        <fieldset>
+          <legend>Consent</legend>
+          <label class="checkbox-label">
+            <input type="checkbox" name="consent" required />
+            I consent to my data being used for admissions processing.*
+          </label>
+        </fieldset>
+
+        <button type="submit">Submit Application</button>
+      </form>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
